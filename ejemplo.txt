@@ -1,0 +1,1 @@
+Cantidad: 50, Origen: Euro, Destino: DólarEstadounidense$
